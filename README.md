@@ -94,6 +94,47 @@ npm run dev
 
 Open the local URL provided by Vite, usually `http://localhost:5173`.
 
+
+## AI Development Experience – Code0
+
+Code0 VS Code Extension was used during the development and review of TaskFlow to understand the application architecture, identify potential issues, improve code quality, and prepare a testing strategy.
+
+### Development Activities
+
+**1. Application Architecture Analysis**
+- **Task:** Analyze the MERN application architecture and explain frontend, backend, database integration, and API communication.
+- **How Code0 helped:** Explained the project structure, React components, Express routes, controllers, and MongoDB models.
+- **Independent verification:** Inspected the actual source files and verified the backend and database connection.
+- **Outcome:** Improved understanding of the complete application architecture.
+
+**2. Backend Code Review**
+- **Task:** Review backend code for validation, error handling, database queries, security, and performance.
+- **How Code0 helped:** Identified potential improvements in input validation, error handling, query safety, and database operations.
+- **Independent verification:** Reviewed backend files and tested task and project retrieval APIs.
+- **Outcome:** Identified backend limitations and improvement opportunities.
+
+**3. Frontend Code Review**
+- **Task:** Review React components, state management, API integration, responsiveness, accessibility, and performance.
+- **How Code0 helped:** Identified potential usability, accessibility, and frontend performance improvements.
+- **Independent verification:** Ran the application and checked its main interface and workflows.
+- **Outcome:** Identified areas for improving frontend quality and usability.
+
+**4. Security and Configuration Review**
+- **Task:** Review environment variables, Git configuration, CORS, API security, and dependencies.
+- **How Code0 helped:** Highlighted security and configuration considerations, including missing authentication and additional validation requirements.
+- **Independent verification:** Checked `.gitignore`, environment file tracking, and dependency audit results.
+- **Outcome:** Confirmed environment files were excluded from Git tracking and dependency audits reported zero known vulnerabilities.
+
+**5. Testing and Verification Plan**
+- **Task:** Prepare a testing plan covering task and project management, search, filters, deadlines, analytics, APIs, and database operations.
+- **How Code0 helped:** Generated a structured test plan with test IDs, execution steps, and expected results.
+- **Independent verification:** Executed backend health checks, task and project retrieval checks, frontend verification, and production build.
+- **Outcome:** Established a structured testing approach and independently verified the core application workflows. The complete generated test plan was not claimed as fully executed.
+
+### Overall Experience
+
+Code0 helped me understand the existing codebase, identify potential issues, review implementation quality, and prepare a structured testing approach. I independently inspected the source code, ran the application, verified API responses, and built the production frontend. This experience improved my understanding of using AI development tools responsibly while validating the implementation independently.
+
 ## Future Improvements
 
 - User authentication and authorization.
